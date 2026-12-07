@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Java
+*.class
+*.log
+*.war
+*.ear
+hs_err_pid*
+*.jar
+# Исключение: обертка Gradle должна быть в репозитории!
+!gradle/wrapper/gradle-wrapper.jar
+
+# OS (Windows / macOS)
+.DS_Store
+Thumbs.db
